@@ -72,6 +72,8 @@ public class Vehicle {
 	void display() {
 		System.out.println(vehicleId+" "+vehicleBrand+" "+model+" "+vehicleType+" "+rentalPrice+" "+isAvailable);
 	}
+	
+	
 	public boolean checkAvailability() {
 		return getIsAvailable();
 	}

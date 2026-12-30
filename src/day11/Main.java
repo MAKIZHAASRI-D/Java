@@ -30,7 +30,12 @@ public class Main {
 		a.depPublic(2000.0);
 		System.out.println(a.getBalance());
 		
+		Savings s1 = new Savings(100,"Anu","Savings",1000.0,5);
+		s1.display();
+		s1.calcInterest();
 		
+		Current c = new Current(102,"Arun","Current",5000.0,100);
+		c.display();
 
 	}
 
