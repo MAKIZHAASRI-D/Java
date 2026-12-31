@@ -13,5 +13,15 @@ public class Current extends Account {
 		super.display();
 		System.out.println(overDraftLimit);
 	}
+	void calcInterest() {
+		System.out.println("Current accnhas no interest.");
+	}
+	void calcCharges() {
+		double b = super.getBalance() * 10/100;
+		System.out.println(b);
+	}
+	void withdraw() {
+		System.out.println(super.getBalance());
+	}
 
 }

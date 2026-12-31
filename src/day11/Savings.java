@@ -15,5 +15,22 @@ public class Savings extends Account {
 		super.display();
 		System.out.println(" "+interestRate);
 	}
+	void deposit(double amount) {
+		super.deposit(amount);
+	}
+	void deposit(double amount , String mode) {
+		super.deposit(amount, mode);
+	}
+	void deposit(double amount, int trancId) {
+		super.deposit(amount, trancId);
+	}
+	/*void calcInterest(){
+		double b = super.getBalance();
+		System.out.println(b*interestRate/100);
+		
+	}*/
+	void calcCharges() {
+		super.display();
+	}
 
 }

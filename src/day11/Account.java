@@ -1,6 +1,6 @@
 package day11;
 
-public class Account {
+ abstract public class Account {
 	
 	private int accNo;
 	private String name;
@@ -31,13 +31,29 @@ public class Account {
 	public void setBalance(double balance) {
 		this.balance = balance;
 	}
-	private void deposit(double amount) {
-		balance+=amount;
+	void deposit(double amount,String mode) {
+		if(amount >=0) {
+			balance += amount;
+			System.out.println("Deposited : "+amount+" Balance : "+balance+" Deposit Mode : "+mode);		}
+		
+	}
+	void deposit(double amount) {
+		if(amount >=0) {
+			balance += amount;
+			System.out.println("Deposited : "+balance);		}
+		
+	}
+	void deposit(double amount,int trancId) {
+		if(amount >=0) {
+			balance += amount;
+			System.out.println("Deposited : "+amount+" Balance : "+balance+" Transaction ID : "+trancId);		}
 		
 	}
 	public void depPublic(double amount) {
 		deposit(amount);
 	}
-
+	
+	abstract void calcInterest();
+	abstract void calcCharges(); 
 }
 
